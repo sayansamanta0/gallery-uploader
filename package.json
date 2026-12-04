@@ -1,0 +1,13 @@
+{
+  "name": "gallery-uploader",
+  "version": "1.0.0",
+  "description": "Web-based gallery folder and multi-photo auto-uploader with Node.js backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "multer": "^1.4.5-lts.1"
+  }
+}

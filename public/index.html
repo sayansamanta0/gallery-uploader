@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery Auto-Uploader</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Gallery Auto-Uploader</h1>
+      <p>Grant folder access on desktop or select photos from your mobile gallery to upload them automatically to your server.</p>
+    </header>
+
+    <section class="card">
+      <div id="dropZone" class="drop-zone">
+        <p class="drop-title">Drag & drop images here</p>
+        <p class="drop-sub">or choose an option below</p>
+        <div class="controls">
+          <button id="folderBtn" class="btn primary">Grant Folder Access & Upload All</button>
+          <button id="filesBtn" class="btn secondary">Select Photos (Mobile / Fallback)</button>
+          <input type="file" id="fileInput" accept="image/*" multiple hidden />
+        </div>
+      </div>
+
+      <div class="progress-section">
+        <div class="status-row">
+          <span id="status">Idle</span>
+          <span id="percent">0%</span>
+        </div>
+        <progress id="progressBar" value="0" max="100"></progress>
+      </div>
+
+      <div id="log" class="log" aria-live="polite"></div>
+    </section>
+
+    <section class="card">
+      <div class="gallery-header">
+        <h2>Uploaded Photos (<span id="photoCount">0</span>)</h2>
+        <button id="refreshBtn" class="btn small">Refresh</button>
+      </div>
+      <div id="galleryGrid" class="gallery-grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
